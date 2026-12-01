@@ -16,7 +16,7 @@ Take a weekly report to the [Dashboard Test](https://github.com/robsaric/robsari
 
 ## Writing and conversations
 
-Kate Giesbrecht and I host [ClinicOperations](https://www.clinicoperations.com/). We ask people who run clinics to walk us through one process their team relies on.
+I co-host [ClinicOperations](https://www.clinicoperations.com/). We ask people who run clinics to walk us through one process their team relies on.
 
 I write about the work and the life I want to make room for.
 
